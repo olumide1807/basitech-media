@@ -39,7 +39,7 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 
 ## Weekly mix (5 days a week)
 
-- LinkedIn Page: one post a day, Tuesday to Monday, at 9:30am Lagos time, always with an image.
+- LinkedIn Page: one post a day, Monday to Friday, at 9:30am Lagos time, always with an image.
 - X: two posts a day at 10:00am (the LinkedIn topic, shortened, with the same image) and 3:00pm (text only: a tip, question, project detail or quick take).
 - Rotate between project spotlights, practical tips for business owners, product updates (school system, coming-soon teaser), a "behind the build" engineering post, and a timely explainer when relevant news exists.
 - Don't repeat a topic or headline from the past three weeks. Check the previous weeks' folders in `social/`.
@@ -50,10 +50,10 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 - The purpose is to **clear up confusion**: what happened, who it affects, and what businesses should do. Cite the official source.
 - Never attack named companies or people. Never take sides in party politics. Skip tragedies.
 - Don't post anything that hasn't been confirmed by a reliable source.
-- **News and controversy posts are always saved as Buffer drafts for the founder to approve, never scheduled.**
+- **Every post is saved as a Buffer draft for the founder to approve. Nothing is scheduled or published automatically.**
 
 ## Images
 
 - Render images with `tools/render.py` (layouts: statement, list, spotlight, showcase, teaser). Keep titles short.
-- Save each week's images in `social/YYYY-MM-week-N/` and push them to `main`. Buffer uses the public link `https://raw.githubusercontent.com/olumide1807/basitech-media/main/social/<folder>/<file>.png`.
+- Save each week's images in `social/YYYY-MM-DD/` (the date of that week's Monday) and push them to `main`. Buffer uses the public link `https://raw.githubusercontent.com/olumide1807/basitech-media/main/social/<folder>/<file>.png`.
 - Never upload unblurred screenshots that show real people's names, emails, phone numbers or money owed.
