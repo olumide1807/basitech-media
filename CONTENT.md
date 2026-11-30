@@ -36,6 +36,7 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 - End most posts with one call to action: a question, "Send us a message", or basitech.com.ng.
 - LinkedIn: 80–200 words, line breaks between ideas, 3–5 hashtags at the end.
 - X: under 250 characters (links count as 23), one idea per post, at most 1 hashtag.
+- **X posts must NOT include the basitech.com.ng link**: X currently blocks the domain as a false positive. End X posts with "DM us to start a project" (or "DM us") instead. LinkedIn posts can keep the link. Remove this rule once the founder confirms X has cleared the domain.
 
 ## Weekly mix (5 days a week)
 
