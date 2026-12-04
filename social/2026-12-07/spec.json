@@ -1,0 +1,42 @@
+[
+  {
+    "file": "tue-pharmacy-spotlight.png",
+    "layout": "spotlight",
+    "kicker": "Project spotlight",
+    "title": "A pharmacy inventory system that warns you before stock runs out",
+    "image": "pharmacy-inventory.jpg",
+    "chips": ["Stock", "Sales", "Low-stock alerts", "Reports"]
+  },
+  {
+    "file": "wed-before-you-build.png",
+    "layout": "list",
+    "kicker": "Before you build",
+    "title": "4 questions to answer before you commission software",
+    "items": [
+      "Which task wastes the most time today?",
+      "Who will use it, and on what device?",
+      "Which reports do you need each month?",
+      "How do payments come in, and who confirms them?"
+    ]
+  },
+  {
+    "file": "thu-email-spam.png",
+    "layout": "statement",
+    "kicker": "Behind the build",
+    "title": "Is your business email landing in spam?",
+    "bullets": [
+      "Set up SPF, DKIM and DMARC records",
+      "Check if your domain is on a blacklist",
+      "Keep bulk mail off your main address"
+    ],
+    "letter": true
+  },
+  {
+    "file": "fri-payments.png",
+    "layout": "teaser",
+    "kicker": "Payments and integrations",
+    "title": "Stop confirming payments one alert at a time",
+    "text": "We connect your website or system to Paystack or Flutterwave, so payments are recorded and receipts go out by email or SMS.",
+    "button": "Send us a message"
+  }
+]
