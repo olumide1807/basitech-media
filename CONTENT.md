@@ -51,7 +51,7 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 - The purpose is to **clear up confusion**: what happened, who it affects, and what businesses should do. Cite the official source.
 - Never attack named companies or people. Never take sides in party politics. Skip tragedies.
 - Don't post anything that hasn't been confirmed by a reliable source.
-- **Every post is saved as a Buffer draft for the founder to approve. Nothing is scheduled or published automatically.**
+- **Posts are scheduled in Buffer at their set times (the founder asked for this on 6 December 2026). They go out without review, so check every claim against this file first. If a channel would go over the free plan's 10 scheduled posts, save the extra posts as drafts.**
 
 ## Images
 
