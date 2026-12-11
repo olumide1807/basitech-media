@@ -1,0 +1,58 @@
+[
+  {
+    "file": "mon-meet-the-founder.png",
+    "layout": "statement",
+    "kicker": "Meet the founder",
+    "title": "Abdulbasit Alaka‑Yusuf",
+    "bullets": [
+      "Software engineer, BSc Computer Science",
+      "Building web applications since 2020",
+      "Working with clients in Nigeria and Ghana"
+    ],
+    "letter": true
+  },
+  {
+    "file": "tue-school-system.png",
+    "layout": "teaser",
+    "kicker": "Product update",
+    "title": "Our school management system is being rebuilt",
+    "text": "One place to manage sessions, staff, students and parents.",
+    "button": "Send us a message"
+  },
+  {
+    "file": "wed-who-owns-your-website.png",
+    "layout": "statement",
+    "kicker": "Tip for business owners",
+    "title": "Who really owns your website?",
+    "bullets": [
+      "Domain registered in your organization's name",
+      "Hosting and email logins you control",
+      "A copy of your site's code and content"
+    ],
+    "letter": true
+  },
+  {
+    "file": "thu-ngo-website.png",
+    "layout": "list",
+    "kicker": "For NGOs and foundations",
+    "title": "4 jobs every NGO website must do",
+    "items": [
+      "Explain your mission in one sentence",
+      "Show your programmes and who they serve",
+      "Make it easy to donate, partner or volunteer",
+      "Load fast on a phone with mobile data"
+    ]
+  },
+  {
+    "file": "fri-holiday-website-checks.png",
+    "layout": "list",
+    "kicker": "Before the holidays",
+    "title": "4 website checks before you close for the year",
+    "items": [
+      "Send a test message through your contact form",
+      "Check your domain and hosting renewal dates",
+      "Make sure the padlock (SSL) still shows",
+      "Save a fresh backup of your site"
+    ]
+  }
+]
