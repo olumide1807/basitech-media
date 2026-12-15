@@ -42,6 +42,7 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 
 - LinkedIn Page: one post a day, Monday to Friday, at 9:30am Lagos time, always with an image.
 - X: two posts a day at 10:00am (the LinkedIn topic, shortened, with the same image) and 3:00pm (text only: a tip, question, project detail or quick take).
+- Wednesday's LinkedIn post and 10:00 X post are the week's carousel, saved as drafts (see "Carousels" below).
 - Rotate between project spotlights, practical tips for business owners, product updates (school system, coming-soon teaser), a "behind the build" engineering post, and a timely explainer when relevant news exists.
 - Don't repeat a topic or headline from the past three weeks. Check the previous weeks' folders in `social/`.
 
@@ -58,3 +59,17 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 - Render images with `tools/render.py` (layouts: statement, list, spotlight, showcase, teaser). Keep titles short.
 - Save each week's images in `social/YYYY-MM-DD/` (the date of that week's Monday) and push them to `main`. Buffer uses the public link `https://raw.githubusercontent.com/olumide1807/basitech-media/main/social/<folder>/<file>.png`.
 - Never upload unblurred screenshots that show real people's names, emails, phone numbers or money owed.
+
+## Carousels (one a week, saved as drafts for review)
+
+The founder chose this on 15 December 2026, adapted from Koladele Olaitan's free "Flyer Carousel" prompt (publikphigor.com/gift). `social/carousel-sample/` is the reference: match its look.
+
+- **When:** one carousel a week, on Wednesday. It takes Wednesday's LinkedIn post (as a PDF document) and Wednesday's 10:00 X post (the first 4 slides as images). Both are **saved as Buffer drafts**, never scheduled, so the founder can check and schedule them himself.
+- **Build:** write `carousel.json` in the week's folder and run `python3 tools/carousel.py social/YYYY-MM-DD/carousel.json social/YYYY-MM-DD`. It saves `<name>-01.png`… and `<name>.pdf`. Slide kinds and fields are documented at the top of `tools/carousel.py`.
+- **The house look:** the brand navy and blue colours and Plus Jakarta Sans tie the set together. Slide 1 is a `hook` on the navy grid with one big object (the till receipt, or an illustration drawn in SVG). The middle slides change kind: a `steps` flow, a real `screen` from `source/`, a `points` list. The last slide is always a `cta`, with the action built into a browser window.
+- **Slide 1 stops the scroll.** One striking object that belongs to the topic, a short headline, at most one line under it. A plain title card is a failure. Only slide 1 has the swipe cue.
+- **4 to 6 slides.** Each slide says one new thing in a different form; no two slides of the same kind in a row.
+- **Few words.** Headlines under ~40 characters, labels under ~35. If the script warns that it shrank text, cut words rather than accept the smaller type.
+- **Screens:** crop to a part that shows no names, emails, phone numbers, bank details or amounts, and circle the one thing the slide is about.
+- **Facts:** the same rules as every post. Only what's in "Real work" above, no invented numbers or results, and keep the calm voice (no jokes that make claims).
+- **Check before saving:** look at every PNG at full size. Text readable, nothing cut off or overlapping by accident, nothing private on a screen.
