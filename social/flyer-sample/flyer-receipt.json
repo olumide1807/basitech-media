@@ -1,0 +1,11 @@
+{
+  "name": "flyer-receipt",
+  "layout": "object",
+  "title": "Uploaded.\nApproved.\nNotified.",
+  "text": "How dues get confirmed in the member portal\nwe built for the NIoB FCT Chapter.",
+  "receipt": {
+    "header": ["NIoB FCT CHAPTER", "MEMBER PORTAL"],
+    "rows": [["ITEM", "DUES"], ["RECEIPT", "UPLOADED"], ["ADMIN", "EMAILED"], ["MEMBER", "NOTIFIED"]],
+    "stamp": "APPROVED"
+  }
+}

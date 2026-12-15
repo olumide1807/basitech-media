@@ -1,0 +1,9 @@
+{
+  "name": "flyer-screen",
+  "layout": "screen",
+  "title": "Payments waiting\nfor confirmation,\nin one place",
+  "image": "niob-portal.jpg",
+  "crop": [0, 0, 452, 140],
+  "highlight": [348, 43, 104, 50],
+  "text": "The NIoB FCT Chapter admin dashboard, built by Basitech. Members upload receipts and admins approve them."
+}
