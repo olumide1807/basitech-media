@@ -1,0 +1,19 @@
+{
+  "name": "wed-claricent-flyer",
+  "layout": "screen",
+  "title": "Built for a\nconstruction firm\nin Ghana",
+  "image": "claricent.jpg",
+  "crop": [
+    180,
+    0,
+    620,
+    240
+  ],
+  "highlight": [
+    652,
+    5,
+    98,
+    40
+  ],
+  "text": "The Claricent Company Limited website, built by Basitech. Getting in touch is one click away."
+}

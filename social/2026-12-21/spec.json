@@ -1,0 +1,45 @@
+[
+  {
+    "file": "mon-domain-renewal-scam.png",
+    "layout": "statement",
+    "kicker": "Scam alert",
+    "title": "Is that domain renewal email real?",
+    "bullets": [
+      "Check who really sent it",
+      "Log in to your registrar directly",
+      "Never pay through the email link"
+    ],
+    "letter": true
+  },
+  {
+    "file": "tue-old-devices-data.png",
+    "layout": "list",
+    "kicker": "Data protection explainer",
+    "title": "Getting rid of old devices? Protect the data",
+    "items": [
+      "Back up what you still need",
+      "Sign out of every account",
+      "Wipe or destroy the storage",
+      "Use a vetted disposal provider and keep records"
+    ]
+  },
+  {
+    "file": "thu-two-step-verification.png",
+    "layout": "list",
+    "kicker": "Five-minute security fix",
+    "title": "Turn on 2FA for these 4 accounts",
+    "items": [
+      "Business email",
+      "Domain registrar",
+      "Website hosting",
+      "Payment dashboard"
+    ]
+  },
+  {
+    "file": "fri-merry-christmas.png",
+    "layout": "teaser",
+    "kicker": "Season's greetings",
+    "title": "Merry Christmas from Basitech",
+    "text": "Thank you to everyone we've worked with in Nigeria and Ghana. Rest well, and see you in 2027."
+  }
+]
