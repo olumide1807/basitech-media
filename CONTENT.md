@@ -60,6 +60,16 @@ This guide is for whoever writes Basitech's weekly posts, including Claude's sch
 - Save each week's images in `social/YYYY-MM-DD/` (the date of that week's Monday) and push them to `main`. Buffer uses the public link `https://raw.githubusercontent.com/olumide1807/basitech-media/main/social/<folder>/<file>.png`.
 - Never upload unblurred screenshots that show real people's names, emails, phone numbers or money owed.
 
+## Holiday posts
+
+The founder chose this on 19 December 2026 (see `social/2026-12-21/fri-christmas-tree.json` and `.png`).
+
+- On a public holiday or festive day (Christmas, New Year, Eid, Independence Day and so on), that day's LinkedIn post and 10:00 X post are a greeting with a big, dramatic illustrated image. Don't use a plain text card.
+- Build it with `tools/flyer.py` (`object` layout) and an SVG `art` drawing of a symbol of the day (for example a glowing Christmas tree with a star, lights and gifts). Make it rich: a glow, light, colour and depth. Keep the navy background, logo and footer.
+- The headline is the greeting (e.g. "Merry\nChristmas."). The line under it is "From Basitech Solutions Limited to you."
+- **Never mention the founder by name in holiday posts**, in the image or the text. Sign off as Basitech Solutions Limited.
+- The text can be warm and short, with punchy lines (e.g. "For one day, the dashboards can wait."). The usual rules on facts still apply.
+
 ## Flyers (Wednesday, saved as drafts for review)
 
 The founder chose this on 15 December 2026, adapted from Koladele Olaitan's free "Flyer Carousel" prompt (publikphigor.com/gift). `social/flyer-sample/` is the reference: match its look.
