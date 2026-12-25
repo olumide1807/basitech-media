@@ -1,0 +1,26 @@
+[
+  {
+    "file": "tue-cbn-payment-data.png",
+    "layout": "list",
+    "kicker": "Payments explainer",
+    "title": "CBN's 1 January payment data rule",
+    "items": [
+      "Payment data generated in Nigeria stays in Nigeria",
+      "Backups, logs and recovery copies too",
+      "Aimed at banks, fintechs and payment providers",
+      "Not a ban on foreign cloud services"
+    ]
+  },
+  {
+    "file": "thu-hand-built-pages.png",
+    "layout": "statement",
+    "kicker": "Behind the build",
+    "title": "Why we swapped a slow WordPress build for hand-built pages",
+    "bullets": [
+      "No heavy theme to load",
+      "Only the code each page needs",
+      "Fewer plugins to update and secure"
+    ],
+    "letter": true
+  }
+]
